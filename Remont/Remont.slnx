@@ -1,0 +1,10 @@
+﻿<Solution>
+  <Project Path="Remont.Android/Remont.Android.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="Remont.Browser/Remont.Browser.csproj" />
+  <Project Path="Remont.Desktop/Remont.Desktop.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="Remont/Remont.csproj" />
+</Solution>
