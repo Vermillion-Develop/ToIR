@@ -9,6 +9,8 @@ public partial class MainViewModel : ViewModelBase
 
     public MainViewModel()
     {
-        
+        CurrentPage = new StartViewModel(this);
     }
+
+    
 }

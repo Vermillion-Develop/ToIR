@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="Z9ikqB5YLlAGSINSf3DF" name="Logic">
-        <mxGraphModel dx="3436" dy="2353" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="3797" dy="2349" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -62,42 +62,15 @@
         </mxGraphModel>
     </diagram>
     <diagram id="Vj8wNwS077WcpKb-Bo5n" name="Precedents">
-        <mxGraphModel dx="2609" dy="2192" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1826" dy="2174" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="Li2XOrTiFCUkZVW0i0TS-0"/>
                 <mxCell id="Li2XOrTiFCUkZVW0i0TS-1" parent="Li2XOrTiFCUkZVW0i0TS-0"/>
                 <mxCell id="D7v9fmNYMCq_r2Egfahl-8" parent="Li2XOrTiFCUkZVW0i0TS-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Мастер цеха" vertex="1">
                     <mxGeometry height="60" width="30" x="50" y="-330" as="geometry"/>
                 </mxCell>
-                <mxCell id="D7v9fmNYMCq_r2Egfahl-14" edge="1" parent="Li2XOrTiFCUkZVW0i0TS-1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
-                    <mxGeometry relative="1" width="160" as="geometry">
-                        <mxPoint x="-110" y="970" as="sourcePoint"/>
-                        <mxPoint x="50" y="970" as="targetPoint"/>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="D7v9fmNYMCq_r2Egfahl-15" edge="1" parent="Li2XOrTiFCUkZVW0i0TS-1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
-                    <mxGeometry relative="1" width="160" as="geometry">
-                        <mxPoint x="-100" y="900" as="sourcePoint"/>
-                        <mxPoint x="60" y="900" as="targetPoint"/>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="D7v9fmNYMCq_r2Egfahl-16" edge="1" parent="Li2XOrTiFCUkZVW0i0TS-1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;">
-                    <mxGeometry relative="1" width="160" as="geometry">
-                        <mxPoint x="-90" y="830" as="sourcePoint"/>
-                        <mxPoint x="70" y="830" as="targetPoint"/>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="D7v9fmNYMCq_r2Egfahl-18" edge="1" parent="Li2XOrTiFCUkZVW0i0TS-1" style="endArrow=block;html=1;endFill=0;" value="">
-                    <mxGeometry height="50" relative="1" width="50" as="geometry">
-                        <mxPoint x="-110" y="1030" as="sourcePoint"/>
-                        <mxPoint x="50" y="1030" as="targetPoint"/>
-                    </mxGeometry>
-                </mxCell>
                 <mxCell id="D7v9fmNYMCq_r2Egfahl-19" parent="Li2XOrTiFCUkZVW0i0TS-1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="ТОиР" vertex="1">
                     <mxGeometry height="950" width="540" x="130" y="-420" as="geometry"/>
-                </mxCell>
-                <mxCell id="D7v9fmNYMCq_r2Egfahl-21" parent="Li2XOrTiFCUkZVW0i0TS-1" style="ellipse;whiteSpace=wrap;html=1;" value="Use Case" vertex="1">
-                    <mxGeometry height="70" width="140" x="-110" y="1050" as="geometry"/>
                 </mxCell>
                 <mxCell id="D7v9fmNYMCq_r2Egfahl-22" parent="Li2XOrTiFCUkZVW0i0TS-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Член бригады" vertex="1">
                     <mxGeometry height="60" width="30" x="50" y="370" as="geometry"/>
@@ -310,7 +283,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="IMxwEu66XqLpTKmMliNk" name="ActivityDiagram">
-        <mxGraphModel dx="2550" dy="1464" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="7043" dy="3876" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="ETTyh6aeqvRtptSPgCfG-0"/>
                 <mxCell id="ETTyh6aeqvRtptSPgCfG-1" parent="ETTyh6aeqvRtptSPgCfG-0"/>
@@ -860,7 +833,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="HhznuNBhkNCrwwOt7pJ1" name="ClassDiagram(Models)">
-        <mxGraphModel dx="2306" dy="849" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="4434" dy="1985" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="nTKursHg_5-q2rIQh0Db-0"/>
                 <mxCell id="nTKursHg_5-q2rIQh0Db-1" parent="nTKursHg_5-q2rIQh0Db-0"/>
@@ -1611,7 +1584,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="pwBSJpkSpgWf3EDPF3a1" name="ClassDiagram(Application)">
-        <mxGraphModel dx="1782" dy="1184" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1233" dy="678" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="6ttkqT9xMeVoOtlkOXo5-0"/>
                 <mxCell id="6ttkqT9xMeVoOtlkOXo5-1" parent="6ttkqT9xMeVoOtlkOXo5-0"/>
@@ -1627,7 +1600,7 @@
                 <mxCell id="B5hav0jREQSAFBKPINwP-1" parent="6ttkqT9xMeVoOtlkOXo5-1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;ITechGlossaryService&lt;/b&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
                     <mxGeometry height="280" width="420" x="650" y="390" as="geometry"/>
                 </mxCell>
-                <mxCell id="B5hav0jREQSAFBKPINwP-2" parent="6ttkqT9xMeVoOtlkOXo5-1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;IStorageService&lt;/b&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+                <mxCell id="B5hav0jREQSAFBKPINwP-2" parent="6ttkqT9xMeVoOtlkOXo5-1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;IStorageService&lt;/b&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ GetAllAvailableMaterialsAsync(): Task&amp;lt;List&amp;lt;MaterialDTO&amp;gt;&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ GetAllAvailableMaterialsInSelectedWorkshop(int? selectedWorkshop): Task&amp;lt;List&amp;lt;MaterialDTO&amp;gt;&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ WasteMaterialsAsync(): Task&amp;lt;ApiResult&amp;gt;&lt;/p&gt;" vertex="1">
                     <mxGeometry height="280" width="420" x="1090" y="90" as="geometry"/>
                 </mxCell>
                 <mxCell id="B5hav0jREQSAFBKPINwP-3" parent="6ttkqT9xMeVoOtlkOXo5-1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;ITechProcessesService&lt;/b&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">

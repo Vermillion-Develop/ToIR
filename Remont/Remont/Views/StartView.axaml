@@ -1,0 +1,27 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:Remont.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Remont.Views.StartView"
+             x:DataType="vm:StartViewModel">
+             <Grid ColumnDefinitions="20*, 60*, 20*" RowDefinitions="15* 85*" Background="#2B2B2B">
+              <Grid Background="#1C1C1C" Grid.ColumnSpan="3">
+                <TextBlock VerticalAlignment="Center" Margin="15,0,0,0" FontSize="24" Foreground="White" Text="ТоИР" />
+
+              </Grid>
+              <StackPanel Grid.Row="1" VerticalAlignment="Center" Orientation="Vertical" Grid.Column="1">
+                <TextBox Margin="0,0,0,5" PlaceholderText="Email"/>
+                <TextBox Margin="0,0,0,5" PlaceholderText="Пароль" />
+                <Button Cursor="Hand" Foreground="white" Content="Войти" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Background="DarkOrange">
+                  <Button.Styles>
+                    <Style Selector=":pointerover /template/ ContentPresenter">
+                      <Setter Property="Background" Value="orange"/>
+                      <Setter Property="Foreground" Value="White"/>
+                    </Style>
+                  </Button.Styles>
+                </Button>
+              </StackPanel>
+             </Grid>
+</UserControl>
