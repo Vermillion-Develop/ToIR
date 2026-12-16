@@ -12,9 +12,21 @@
 
               </Grid>
               <StackPanel Grid.Row="1" VerticalAlignment="Center" Orientation="Vertical" Grid.Column="1">
+                <ListBox ItemsSource="{Binding GettedRoles}">
+                  <ListBox.ItemTemplate>
+                    <DataTemplate>
+                      <StackPanel Orientation="Horizontal">
+                        <TextBlock>
+                          <Run Text="Должность: " />
+                          <Run Text="{Binding Name}" />
+                        </TextBlock>
+                      </StackPanel>
+                    </DataTemplate>
+                  </ListBox.ItemTemplate>
+                </ListBox>
                 <TextBox Margin="0,0,0,5" PlaceholderText="Email"/>
                 <TextBox Margin="0,0,0,5" PlaceholderText="Пароль" />
-                <Button Cursor="Hand" Foreground="white" Content="Войти" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Background="DarkOrange">
+                <Button Command="{Binding GetAllRolesCommand}" Cursor="Hand" Foreground="white" Content="Войти" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Background="DarkOrange">
                   <Button.Styles>
                     <Style Selector=":pointerover /template/ ContentPresenter">
                       <Setter Property="Background" Value="orange"/>

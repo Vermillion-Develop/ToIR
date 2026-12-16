@@ -1,6 +1,8 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using RemontBackground.Data;
+using RemontShared.Models;
 
 namespace RemontBackground.Controllers
 {
@@ -14,10 +16,18 @@ namespace RemontBackground.Controllers
             _context = context;
         }
 
-        [HttpGet("getAllEquip")]
-        public async Task<ActionResult<List<string>>> GetAllEquipments()
+        [HttpGet("getRoles")]
+        public async Task<ActionResult<List<Role>>> GetAllRoles()
         {
-            return new List<string>();
+            try
+            {
+                var list = await (from r in _context.Roles select r).ToListAsync();
+                return Ok(list);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500);
+            }
         }
     }
 }
